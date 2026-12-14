@@ -101,7 +101,7 @@ The application is designed to work on desktop, tablet, and mobile screens.
 
 ## 👨‍💻 Author
 
-Frontend Developer Candidate
+Aakash Kumar Sinha
 
 ## 📄 Disclaimer
 
