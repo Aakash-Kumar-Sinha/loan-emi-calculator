@@ -25,18 +25,24 @@ A responsive Loan EMI Calculator built using React and JavaScript. This applicat
 
 ## 📂 Project Structure
 
+```text
 loan-emi-calculator/
 │
 ├── public/
+│
 ├── src/
 │   ├── App.jsx
 │   ├── App.css
+│   ├── index.css
 │   └── main.jsx
 │
+├── .gitignore
 ├── index.html
 ├── package.json
 ├── package-lock.json
+├── vite.config.js
 └── README.md
+```
 
 ## ⚙️ Installation and Setup
 
